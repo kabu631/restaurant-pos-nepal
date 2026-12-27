@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+PyMySQL
+jinja2
+python-multipart
+bcrypt
+python-jose[cryptography]
+python-escpos
+qrcode[pil]
+pillow
+httpx
+python-dotenv
